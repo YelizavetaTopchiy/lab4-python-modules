@@ -1,0 +1,10 @@
+Topchii/
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+languages.txt
+languages_gtrans4.txt
+*_it.txt

@@ -1,0 +1,7 @@
+{
+  "input_file": "input_text.txt",
+  "target_language": "it",
+  "module": "module_deep",
+  "output": "screen",
+  "sentence_count": 2
+}
